@@ -1,0 +1,96 @@
+/* デザイン仕様書の 2〜4 章の変数 */
+
+/*
+  Pixel Operator（CC0・無料）は Google Fonts にないので、自分のサーバーに置く。
+  css/fonts/ に PixelOperator.ttf と PixelOperator-Bold.ttf を入れると使われる。
+  入っていないときは Google Fonts の Pixelify Sans で代わりに表示する。
+*/
+@font-face {
+  font-family: "Pixel Operator";
+  src: local("Pixel Operator"), url("fonts/PixelOperator.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pixel Operator";
+  src: local("Pixel Operator Bold"), url("fonts/PixelOperator-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  /* ---------- カラー（2-1, 2-2） ---------- */
+  --color-main: #07090A;
+  --color-sub: #1C2620;
+  --color-accent: #39FF14;
+  --color-text: #E8F0EA;
+  --color-text-muted: #8FA89A;
+
+  --color-panel: rgba(7, 9, 10, 0.88);
+  --color-line: #2E3D33;
+  --color-binary: rgba(57, 255, 20, 0.07);
+  --color-accent-glow: rgba(57, 255, 20, 0.45);
+  --color-on-accent: #07090A;
+
+  /* ---------- フォント（3 章） ---------- */
+  --font-display: "Pixel Operator", "Pixelify Sans", "VT323", monospace;
+  --font-mono: "VT323", "Share Tech Mono", monospace;
+  --font-jp-dot: "DotGothic16", "Noto Sans JP", sans-serif;
+  --font-jp: "Noto Sans JP", sans-serif;
+  /* 英字のドット文字＋日本語が混ざる所（総称フォントを途中に入れない） */
+  --font-mono-jp: "VT323", "DotGothic16", monospace;
+  --font-display-jp: "Pixel Operator", "Pixelify Sans", "DotGothic16", sans-serif;
+
+  /* ---------- 文字サイズ（3-1・スマホ） ---------- */
+  --fs-hero-date: 72px;
+  --fs-h1: 40px;
+  --fs-h2: 32px;
+  --fs-h3: 18px;
+  --fs-body: 16px;
+  --fs-small: 14px;
+  --fs-label: 14px;
+
+  /* 参考サイト②に合わせる */
+  --fs-date: 30px;
+  --fs-month: 9px;
+  --fs-live-title: 15px;
+  --fs-venue: 11.5px;
+  --fs-card-cat: 10px;
+  --fs-card-name: 14px;
+  --fs-card-price: 12px;
+
+  /* ---------- 余白（4-3） ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+  --space-7: 96px;
+
+  /* ---------- レイアウト（4-1） ---------- */
+  --container: 960px;
+  --gutter: 16px;
+  --header-h: 56px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --fs-hero-date: 112px;
+    --fs-h1: 64px;
+    --fs-h2: 44px;
+    --fs-h3: 20px;
+    --fs-label: 16px;
+    --fs-date: 42px;
+    --fs-month: 10px;
+    --gutter: 32px;
+    --header-h: 72px;
+  }
+}

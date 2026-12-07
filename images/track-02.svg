@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" shape-rendering="crispEdges"><defs></defs><rect width="600" height="600" fill="#39FF14"/>
+<path d="M80,940 L140,900 L229,833 L315,763 L399,690 L477,612 L550,528 L617,439 L679,345 L735,249 L789,152 L840,56 L650,240 L697,270 L580,368 L623,395 L509,489 L549,511 L438,599 L473,614 L365,695 L397,703 L291,777 L319,777 L216,845 L240,839 L140,902 L160,892 L120,916 L80,940 Z" transform="translate(620 -40) scale(-0.8 0.8)" fill="#07090A" opacity="1" stroke-linejoin="miter"/>
+<rect x="40.0" y="406.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="128.0" y="406.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="40.0" y="428.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="62.0" y="428.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="106.0" y="428.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="128.0" y="428.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="40.0" y="450.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="84.0" y="450.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="128.0" y="450.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="40.0" y="472.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="84.0" y="472.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="128.0" y="472.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="40.0" y="494.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="128.0" y="494.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="40.0" y="516.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="128.0" y="516.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="40.0" y="538.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="128.0" y="538.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="194.0" y="450.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="216.0" y="450.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="238.0" y="450.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="260.0" y="472.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="194.0" y="494.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="216.0" y="494.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="238.0" y="494.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="260.0" y="494.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="172.0" y="516.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="260.0" y="516.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="194.0" y="538.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="216.0" y="538.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="238.0" y="538.0" width="22.0" height="22.0" fill="#07090A"/>
+<rect x="260.0" y="538.0" width="22.0" height="22.0" fill="#07090A"/>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.14"/></pattern><rect width="600" height="600" fill="url(#scan)"/></svg>

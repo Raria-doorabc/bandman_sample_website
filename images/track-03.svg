@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" shape-rendering="crispEdges"><defs></defs><rect width="600" height="600" fill="#1C2620"/>
+<text x="0" y="18" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">100111100110010001101100010011110101100010000101110111</text>
+<text x="0" y="36" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">101000101001010011000000101011000110110000010100111010</text>
+<text x="0" y="54" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">011110100011000100111011001000110111011000110111111111</text>
+<text x="0" y="72" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">010111101010101011001001010101000111000000001110001001</text>
+<text x="0" y="90" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">000011011011011101110001110011101101011011101010101011</text>
+<text x="0" y="108" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">100111100010011010000111111110000001100001011100000010</text>
+<text x="0" y="126" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">010101000001101011100010000010000100011001100011100010</text>
+<text x="0" y="144" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">000010010011011101101110000010011011011011100110111010</text>
+<text x="0" y="162" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">100001100110000111110101100000001101001111011000110010</text>
+<text x="0" y="180" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">110000100110111101100010101010000101001000000001001110</text>
+<text x="0" y="198" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">010000000000011110000110101010110011110100001111000001</text>
+<text x="0" y="216" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">001011010001010100100011010001001010100110011110010110</text>
+<text x="0" y="234" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">011100000010000010101001100101101100110011110101000010</text>
+<text x="0" y="252" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">010111111110101110001010110001100001100110101110011100</text>
+<text x="0" y="270" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">010010010001011100100110100001011110100010110000010111</text>
+<text x="0" y="288" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">100011111010011001100110011000110111101010100000011111</text>
+<text x="0" y="306" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">000001110011100110011000101011011110100100100100000111</text>
+<text x="0" y="324" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">111111111001011101011111100100110011110100000110011101</text>
+<text x="0" y="342" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">000001010001101110000100111010010110100101111111110000</text>
+<text x="0" y="360" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">101000001011000110100111001000101010011011101111000010</text>
+<text x="0" y="378" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">011111000000011000001000000000010101100001111101011110</text>
+<text x="0" y="396" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">111011011111010100000011011011000000000011011010110000</text>
+<text x="0" y="414" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">001111111010011000000010111110110111000111011111011111</text>
+<text x="0" y="432" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">111111111101010001010100011001100100010111011000111000</text>
+<text x="0" y="450" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">001010111001110111000110101110100010011000101100101011</text>
+<text x="0" y="468" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">111101001111100010011110001110001110110001001000100100</text>
+<text x="0" y="486" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">110011000110100110111111011011010100111011101100010001</text>
+<text x="0" y="504" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">111100000110101011000001101011000010001111111011011111</text>
+<text x="0" y="522" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">110011001011010011100111011000010110111000011001001011</text>
+<text x="0" y="540" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">010000001001011010011101110101110001111101011110000101</text>
+<text x="0" y="558" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">000010011101011100010110101001100101101000110101011101</text>
+<text x="0" y="576" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">110100100101111111010011111111111000100000001111111111</text>
+<text x="0" y="594" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">001011000010110001001101100101011001011001110000110000</text>
+<text x="0" y="612" font-family="monospace" font-size="18" fill="#E8F0EA" opacity="0.06">110111011110000111000111011101001011011110010100011101</text>
+<path d="M80,940 L140,900 L229,833 L315,763 L399,690 L477,612 L550,528 L617,439 L679,345 L735,249 L789,152 L840,56 L650,240 L697,270 L580,368 L623,395 L509,489 L549,511 L438,599 L473,614 L365,695 L397,703 L291,777 L319,777 L216,845 L240,839 L140,902 L160,892 L120,916 L80,940 Z" transform="translate(40 30) scale(0.62) rotate(-12 500 500)" fill="none" stroke="#39FF14" stroke-width="10" opacity="1" stroke-linejoin="miter"/>
+<rect x="40.0" y="406.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="128.0" y="406.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="40.0" y="428.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="106.0" y="428.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="40.0" y="450.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="84.0" y="450.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="40.0" y="472.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="62.0" y="472.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="40.0" y="494.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="84.0" y="494.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="40.0" y="516.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="106.0" y="516.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="40.0" y="538.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="128.0" y="538.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="216.0" y="406.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="194.0" y="450.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="216.0" y="450.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="216.0" y="472.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="216.0" y="494.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="216.0" y="516.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="194.0" y="538.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="216.0" y="538.0" width="22.0" height="22.0" fill="#39FF14"/>
+<rect x="238.0" y="538.0" width="22.0" height="22.0" fill="#39FF14"/>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity="0.22"/></pattern><rect width="600" height="600" fill="url(#scan)"/></svg>
